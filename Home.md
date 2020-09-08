@@ -120,4 +120,4 @@ print("The window is now closed")
 And that covers the basic. If you understood the above, you should be able to understand the rest of the documentation and its examples. Good luck!
 
 ## Advanced Techniques
-[Follow this link](https://google.com)
+[Follow this link](https://github.com/Syndelis/eel-engine/wiki/Advance-Techniques)
